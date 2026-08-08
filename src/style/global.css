@@ -1,0 +1,106 @@
+/* ===== 全局重置 + CSS 变量 ===== */
+:root {
+  /* 番茄配色 */
+  --tomato-red: #e74c3c;
+  --tomato-red-dark: #c0392b;
+  --tomato-red-light: #ff6b6b;
+  --tomato-green: #27ae60;
+  --tomato-green-dark: #1e8449;
+  --tomato-leaf: #2ecc71;
+  --tomato-blush: #ff9ff3;
+  --tomato-eye: #2c3e50;
+  --tomato-eye-highlight: #ffffff;
+  --tomato-mouth: #d35400;
+
+  /* 优先级配色 */
+  --priority-urgent: #e74c3c;
+  --priority-normal: #f39c12;
+  --priority-low: #95a5a6;
+
+  /* UI 配色 */
+  --bg-paper: #fef9e7;
+  --bg-paper-border: #f0e68c;
+  --bg-overlay: rgba(0, 0, 0, 0.3);
+  --text-primary: #2c3e50;
+  --text-secondary: #7f8c8d;
+  --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.1);
+  --shadow-medium: 0 8px 32px rgba(0, 0, 0, 0.15);
+  --radius-lg: 16px;
+  --radius-md: 10px;
+  --radius-sm: 6px;
+
+  /* 动画 */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.3s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  color: var(--text-primary);
+  background: transparent;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#app {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+/* 隐藏类 */
+.hidden {
+  display: none !important;
+}
+
+/* ===== 设置按钮 ===== */
+#settings-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: var(--shadow-soft);
+  font-size: 22px;
+  cursor: pointer;
+  z-index: 999;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#settings-btn:hover {
+  transform: scale(1.1) rotate(30deg);
+  box-shadow: var(--shadow-medium);
+}
+
+/* ===== 滚动条美化 ===== */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #aaa;
+}
